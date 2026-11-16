@@ -97,3 +97,21 @@ main .hero-lead{margin-top:20px}
  main h1{font-size:clamp(1.2rem,5.28vw,1.48rem)}
  main h2{font-size:clamp(1.12rem,4.8vw,1.35rem)}
 }
+
+/* Match the text and controls to the artist's name. */
+:root{--body:var(--display);--label:var(--display)}
+
+/* Use the same reading, navigation and button sizes as the main site. */
+main :is(p,li,summary,label,figcaption,small),main a{font-family:var(--display);font-size:1rem!important}
+main :is(p,li,summary,label,figcaption,small) :is(a,span,strong,small,em){font-size:inherit!important}
+main :is(.button,button){font-family:var(--display);font-size:.84rem!important}
+main :is(input,select,textarea){font-family:var(--display);font-size:1rem}
+.service-nav,.service-footer,.service-footer :is(a,span){font-family:var(--display);font-size:1rem!important}
+
+/* Match the regular typeface and letter spacing of the main pages. */
+body,body *{font-family:var(--display)!important;font-style:normal!important;font-weight:400!important}
+main .eyebrow{letter-spacing:normal}
+@media(max-width:700px){main .eyebrow{text-wrap:balance}}
+
+/* Use natural letter case for section labels. */
+main .eyebrow{text-transform:none!important;letter-spacing:-.025em}

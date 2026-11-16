@@ -1,11 +1,13 @@
 const t = window.siteTranslate;
 const siteHeader = document.querySelector('.site-header');
 function updatePinnedHeader() {
-  siteHeader.classList.toggle('is-scrolled', window.scrollY > 64);
+  const mobileHome = document.body.dataset.demoPage === 'home' && window.matchMedia('(max-width:700px)').matches;
+  siteHeader.classList.toggle('is-scrolled', !mobileHome && window.scrollY > 64);
 }
 updatePinnedHeader();
 window.addEventListener('scroll', updatePinnedHeader, { passive: true });
 window.addEventListener('pageshow', updatePinnedHeader);
+window.matchMedia('(max-width:700px)').addEventListener('change', updatePinnedHeader);
 if ('ResizeObserver' in window) {
   new ResizeObserver(() => {
     document.documentElement.style.setProperty('--site-header-height', siteHeader.offsetHeight + 'px');

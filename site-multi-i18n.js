@@ -514,6 +514,7 @@ const english = {
   "Музиката е лична среща": "Music is a personal encounter",
   "МУЗИКАЛНИ ПРОЕКТИ": "MUSICAL PROJECTS",
   "Слушайте в SoundCloud": "Listen on SoundCloud",
+  "За участия": "For live events",
   "На сцената с Лили Иванова · Снимка: Ина Янева": "On stage with Lili Ivanova · Photo: Ina Yaneva",
   "На сцената с Лили Иванова": "On stage with Lili Ivanova",
   "Изпълнение на открито": "Outdoor performance",
@@ -528,6 +529,43 @@ const english = {
   "Афиш за концерт на Dream of OZ в Берлин през 2023 г.": "Poster for a Dream of OZ concert in Berlin in 2023",
   "Афиш от Берлин · 2023": "Berlin poster · 2023"
 };
+
+/* Sentence-case labels retain the existing language switch. */
+Object.assign(english, {
+  "Tango Cats · от 2017 година": "Tango Cats · since 2017",
+  "Албум · 2016": "Album · 2016",
+  "В медиите": "In the media",
+  "Вашият личен почерк": "Your personal touch",
+  "Видео · 2018": "Video · 2018",
+  "Голям пакет": "Large package",
+  "Делови поводи": "Business occasions",
+  "Добре дошли": "Welcome",
+  "Еднократна среща": "A single session",
+  "За мен": "About",
+  "Запис": "Recording",
+  "Имейл": "Email",
+  "Индивидуални онлайн уроци": "One-to-one online lessons",
+  "Интервю · Bulgaria ON AIR · 2026": "Interview · Bulgaria ON AIR · 2026",
+  "Как работим": "How it works",
+  "Лили Иванова": "Lili Ivanova",
+  "Малък пакет": "Small package",
+  "Музика за вашето събитие": "Music for your event",
+  "Музика за видеоигри": "Music for video games",
+  "Музикален проект": "Musical project",
+  "Музикални проекти": "Musical projects",
+  "На живо в Sofia Live Club": "Live at Sofia Live Club",
+  "Нека поговорим": "Let's talk",
+  "Посрещане на гости": "Welcoming guests",
+  "Продължителност": "Duration",
+  "Първа среща": "First meeting",
+  "Първото впечатление": "First impressions",
+  "С внимание към детайлите": "Attention to detail",
+  "Среден пакет": "Medium package",
+  "Студийни записи": "Studio recordings",
+  "Сценичен проект": "Stage project",
+  "Телефон": "Phone",
+  "Формати и условия": "Formats and terms"
+});
 let currentLanguage=document.documentElement.lang==='en'?'en':'bg';
 window.siteTranslate = value => currentLanguage==='en' ? (english[value] ?? value) : value;
 const reverseEnglish=new Map(Object.entries(english).map(([bg,en])=>[en,bg]));
