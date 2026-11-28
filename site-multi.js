@@ -97,7 +97,7 @@ function playBowGlint() {
   homeSection.classList.add('is-glinting');
   document.querySelector('.opening-name a')?.classList.add('brand-glint');
   glintTarget.classList.add('navigation-glint');
-  glintEndTimer = setTimeout(() => { stopBowGlint(); scheduleNavigationGlint(); }, 3200);
+  glintEndTimer = setTimeout(() => { stopBowGlint(); scheduleNavigationGlint(); }, 4500);
 }
 function queueBowGlint(delay = 120) {
   clearTimeout(glintStartTimer);
