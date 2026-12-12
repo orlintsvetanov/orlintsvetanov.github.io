@@ -363,3 +363,9 @@ body[data-demo-page="home"] .opening-name .opening-role{font-family:Prata,Georgi
  body[data-demo-page="events"] .demo-overview:has(> figure)>div:first-child>p:not(.eyebrow){grid-row:2}
  body[data-demo-page="events"] .demo-overview:has(> figure)>div:first-child>.demo-overview-links{grid-row:3}
 }
+
+/* Keep interior-page menu text clear above the page content. */
+@media(max-width:800px){body[data-demo-page]:not([data-demo-page="home"]) #site-nav.is-open{background:#151216!important}}
+
+/* Cancel the old sideways portrait offset in the reviewed biography layout. */
+body[data-demo-page="about"] #about .portrait-reviewed img{transform:none!important}

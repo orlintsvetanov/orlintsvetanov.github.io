@@ -11,3 +11,6 @@
 @media(max-width:600px){.featured-events,.selected-events-list{grid-template-columns:1fr}}
 body[data-demo-page="events"] #main .featured-events .simple-event h3{color:#f1ce87!important}
 body[data-demo-page="events"] #main .featured-events .simple-event p{color:#e8dcd4!important}
+
+/* Separate the project actions on small screens. */
+.del-padre-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;align-items:center}
